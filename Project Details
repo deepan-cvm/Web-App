@@ -1,0 +1,9 @@
+Serverless Web Application on AWS
+Description:
+This project demonstrates how to build and deploy a fully serverless web application using AWS services:
+Amazon S3 for static website hosting
+AWS Lambda for backend logic
+Amazon DynamoDB for database storage
+Amazon API Gateway to handle API requests
+
+The application is designed to be scalable, cost-efficient, and highly available, showcasing the power of AWS serverless architecture. This project is ideal for beginners exploring AWS or anyone looking for a hands-on cloud computing project.
